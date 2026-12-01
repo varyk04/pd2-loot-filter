@@ -3231,12 +3231,12 @@ ItemDisplay[VKWARFIST RARE !ID ETH VKCLASSILVL FILTLVL>5 CLVL>69]: %DOT-A8%%NAME
 ItemDisplay[VKWARFIST RARE !ID ASSASSIN VKCLASSILVL FILTLVL~6-7 CLVL>69]: %DOT-A8%%TIER-7%%NAME%
 ItemDisplay[VKWARFIST RARE !ID VKCLASSILVL FILTLVL~6-7 CLVL>69]: %NAME%
 ItemDisplay[SIN RARE !ID !(TOWN OR INVENTORY OR STASH OR CUBE OR EQUIPPED OR MERC) FILTLVL>5 CLVL>69]: {%NAME%}
-//Pelts and barb helms: own class pinned; other classes see them without a pin on Strict, hidden on Max
-ItemDisplay[((DRU DRUID) OR (BAR BARBARIAN)) RARE !ID VKCLASSILVL FILTLVL>5 CLVL>69]: %DOT-A8%%TIER-7%%NAME%
-ItemDisplay[(DRU OR BAR) RARE !ID VKCLASSILVL FILTLVL~6-7 CLVL>69]: %NAME%
+//Barb helms: own class pinned; other classes see them without a pin on Strict, hidden on Max. Druid pelts are hidden for everyone (uniques win that slot)
+ItemDisplay[BAR BARBARIAN RARE !ID VKCLASSILVL FILTLVL>5 CLVL>69]: %DOT-A8%%TIER-7%%NAME%
+ItemDisplay[BAR RARE !ID VKCLASSILVL FILTLVL~6-7 CLVL>69]: %NAME%
 ItemDisplay[(DRU OR BAR) RARE !ID !(TOWN OR INVENTORY OR STASH OR CUBE OR EQUIPPED OR MERC) FILTLVL>5 CLVL>69]: {%NAME%}
-//Necro heads and paladin shields: own class only
-ItemDisplay[((NEC NECROMANCER) OR (DIN PALADIN)) RARE !ID VKCLASSILVL FILTLVL>5 CLVL>69]: %DOT-A8%%TIER-7%%NAME%
+//Necro heads: own class only. Paladin shields are hidden for everyone (uniques win that slot)
+ItemDisplay[NEC NECROMANCER RARE !ID VKCLASSILVL FILTLVL>5 CLVL>69]: %DOT-A8%%TIER-7%%NAME%
 ItemDisplay[(NEC OR DIN) RARE !ID !(TOWN OR INVENTORY OR STASH OR CUBE OR EQUIPPED OR MERC) FILTLVL>5 CLVL>69]: {%NAME%}
 //Orbs: own class only. Caster weapons, so no ethereal-only rule on Max
 ItemDisplay[SOR SORCERESS RARE !ID VKCLASSILVL FILTLVL>5 CLVL>69]: %DOT-A8%%TIER-7%%NAME%
