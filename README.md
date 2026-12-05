@@ -52,7 +52,8 @@ These rules only apply at character level 70 and up. Below that, every level wor
   - Ethereal merc bases (Thresher, Giant Thresher, Cryptic Axe, War Pike and so on), plain is fine.
   - White items with class skills.
 - Strict (6 and 7): only sellable bases.
-  - Ethereal Sacred Armor, Archon Plate and Shadow Plate with enhanced defense, 0 or 4 sockets.
+  - Ethereal elite body armor with enhanced defense, 0 or 4 sockets.
+  - Any body armor with 20%+ enhanced defense and 3 or 4 sockets.
   - Demonhead and Bone Visage with 15%+ enhanced defense, 0 or 3 sockets.
   - Paladin shields with 28+ all resist and enhanced defense, 0 or 4 sockets.
 - Max-Strictness (8): only ethereal Sacred Armor with enhanced defense, 0 or 4 sockets.
