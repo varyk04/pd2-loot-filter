@@ -69,4 +69,4 @@ These rules only apply at character level 70 and up. Below that, every level wor
 - **Map tooltips:** monster immunities checked against the PD2 wiki for all tier 1 to 3 maps, including Kyovashad's new fire, lightning and magic immunes.
 - **Boots:** identified boots show their total resist (for example "95R") and a Dual, Tri or Quad Res line, from Roofoo's filter.
 - **Sounds:** Uber Ancients sigils play the "Over here!" sound. Lilith's Mirror, the Vial of Lightsong, the Skeleton Key and the Horadric Navigator share the Blood Raven thunder crash.
-- **Unique tweaks:** Mithril Point and Bramble Mitts uniques are toned down (no sound, 1 asterisk). The new Warriv's Warder and Spectral Plate uniques get the short hammer-on-anvil sound and 3 asterisks.
+- **Unique tweaks:** Mithril Point and Bramble Mitts uniques are toned down (no sound, 1 asterisk). The new Warriv's Warder and Spectral Plate uniques get the short hammer-on-anvil sound and 3 asterisks. Witchwild String gets 1 asterisk like Endlesshail. Sigon's Guard (set Tower Shield) and Steelclash (unique Kite Shield) get 1 asterisk as +2 skill prebuff shield bases once slammed with +1 skill.
