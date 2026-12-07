@@ -436,6 +436,12 @@ ItemDisplay[MAPTIER>0 !ID UNI !TOWN]: %SOUNDID-35%%NAME%{%NAME%}%CONTINUE% //hel
 ItemDisplay[GRAILUNI OR GRAILSET]: %NAME%%PURPLE% [GRAIL]%CONTINUE%
 ItemDisplay[GRAILUNI OR GRAILSET]: %SOUNDID-4715%%NAME%{%NAME%}%CONTINUE% //Roofoo's grail sound. Grail items skip Kryszard's sounds above so this one always plays
 
+//POTENTIAL RECOLORS (PD2 Cosmetics page). Tags unidentified uniques whose base can drop as an alternate skin. The filter can't see the skin, so it's a maybe.
+//5th Anniversary: Mang Song's Lesson (6ws), Stormshield (uit), Shaftstop (xhn), Harlequin Crest (uap), Fenris (dr6)
+//Special Edition (S14): Ormus' Robes (uui), Ribcracker (8ls), Stormspire (7wc), Earth Shifter (7gm, shared with The Cranium Basher), Fleshripper (7kr), Buriza-Do Kyanon (8hx), Hellslayer (7bt), Chance Guards (mgl), Herald of Zakarum (pa9), The Grandfather (7gd), Venom Grip (xlg), Giant Skull (uh9), Head Hunter's Glory (ush), Medusa's Gaze (uow), Guardian Angel (xlt), Spirit Shroud (xui), String of Ears (zlb), War Traveler (xtb)
+Alias[VKRECOLOR]: ((6ws OR uit OR xhn OR uap OR dr6 OR uui OR 8ls OR 7wc OR 7gm OR 7kr OR 8hx OR 7bt OR mgl OR pa9 OR 7gd OR xlg OR uh9 OR ush OR uow OR xlt OR xui OR zlb OR xtb) UNI !ID)
+ItemDisplay[VKRECOLOR]: %NAME%%GRAY% (recolor?)%CONTINUE%
+
 //Gold
 ItemDisplay[GOLD<100 (CLVL>11 OR FILTLVL>5)]:
 ItemDisplay[GOLD<200 (CLVL>23 OR FILTLVL>5)]:
