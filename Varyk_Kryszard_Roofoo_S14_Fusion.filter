@@ -27,7 +27,7 @@ ItemDisplay[box FILTLVL=3]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Setting
 ItemDisplay[box FILTLVL=4]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%4 - %TAN%Recommended%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 ItemDisplay[box FILTLVL=5]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%5 - %TAN%Recommended %WHITE%- %RED%w/o Potions%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 ItemDisplay[box FILTLVL=6]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%6 - %ORANGE%Strict Filter %WHITE%- %RED%w/o Potions and Flawless Gems/Skulls %WHITE%(Rejuvs still show)%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
-ItemDisplay[box FILTLVL=7]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%7 - %ORANGE%Stricter Filter %WHITE%- %RED%Strict, minus magic Large Charms, merc and crafting bases and own-class pelts/paladin shields (see README)%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
+ItemDisplay[box FILTLVL=7]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%7 - %ORANGE%Stricter Filter %WHITE%- %RED%Strict, minus 35% rejuvs, magic Large Charms, merc and crafting bases and own-class pelts/paladin shields (see README)%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 ItemDisplay[box FILTLVL=8]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%8 - %RED%Max-Strictness Filter%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 
 //DEFINE ALIASES
@@ -93,10 +93,10 @@ Alias[LODOKUNI7]: ((7ts OR 7s8 OR 9bw OR 7wc OR 7bw OR 7ws OR 7fl OR 7cr OR 7gm 
 //OK/Lower Value UNIQUES only when ETH
 Alias[LODLOWUNIETH1]: ((mau OR 9st OR uvb OR 9m9) UNI ETH !ID)
 //OK/Lower Value UNIQUES
-Alias[LODLOWUNI1]: ((7pa OR 7bt OR ltp OR xtp OR xth OR xpl OR xld OR 7b7 OR 8hx OR 7cs OR xmb OR tbt OR amb OR 7sc OR 7ls OR 6hx OR upk OR 7gl OR ush OR 8ls OR bad OR 6sw OR 8cb OR 8s8 OR kit OR 8ws OR tgl OR umb OR aar OR 9ls OR 7gi OR 7wb OR 7ga OR amd OR 8rx OR xtg OR xhg OR xsh OR oba) UNI !ID)
+Alias[LODLOWUNI1]: ((7pa OR 7bt OR ltp OR xtp OR xth OR xpl OR xld OR 7b7 OR 8hx OR 7cs OR xmb OR tbt OR amb OR 7sc OR 7ls OR 6hx OR upk OR 7gl OR ush OR 8ls OR bad OR 6sw OR 8cb OR 8s8 OR kit OR 8ws OR tgl OR umb OR aar OR 9ls OR 7gi OR 7wb OR 7ga OR amd OR 8rx OR xtg OR xhg OR xsh OR oba OR mbt) UNI !ID)
 //Uniques worth notifying
 //Armors
-Alias[LODNOTIFYUNI1]: ((brs OR fld OR xkp OR xul OR xlm OR drb OR 9sp OR mbt OR rng OR xng OR xui OR spl OR xmg OR xsk OR xml OR xlb OR xap OR xrs OR gth OR (BELT !(vbl OR hbl)) OR skp OR xhl OR xrn OR vbt OR uvb OR lgl OR vgl OR mgl OR hgl OR xlg OR xvg OR xts OR xrg OR xar) UNI !ID)
+Alias[LODNOTIFYUNI1]: ((brs OR fld OR xkp OR xul OR xlm OR drb OR 9sp OR rng OR xng OR xui OR spl OR xmg OR xsk OR xml OR xlb OR xap OR xrs OR gth OR (BELT !(vbl OR hbl)) OR skp OR xhl OR xrn OR vbt OR uvb OR lgl OR vgl OR mgl OR hgl OR xlg OR xvg OR xts OR xrg OR xar) UNI !ID)
 //Weapons
 Alias[LODNOTIFYUNI2]: (((8lb OR 92h OR 9wc OR 92h OR 6rx OR 9gw OR 7m7 OR 9cl OR mau OR 7sr OR 9ba OR 72a OR 7o7 OR 9yw OR 9fc OR 9kr OR 6l7 OR dgr OR 9ma OR 9wh OR 9ws OR 6cs OR 7gs OR 9sb OR 9bs OR 9tr OR 9la OR 9s8 OR 9m9) OR (ELT (THROWING OR JAV)) OR 7sp) UNI !ID)
 
@@ -2259,7 +2259,7 @@ ItemDisplay[((MAG OR RARE OR CRAFT) AND ((AMASTAFF WEAPON) OR NECSTAFF OR ASNSTA
 //Health & Mana & Rejuvenation Potions
 ItemDisplay[rvl]: %PURPLE%R %WHITE%Full{%WHITE%Full Rejuvenation Potion}%CONTINUE%
 ItemDisplay[rvs]: %PURPLE%r %WHITE%35%{%PURPLE%r %WHITE%35%, Perf %YELLOW%O%WHITE%, %BLUE%Ring %WHITE%= Light Res %BLUE%Ring%NL%%WHITE%3x %PURPLE%r %WHITE%35% = %PURPLE%R%WHITE% Full%NL%%TAN% Note%WHITE%: Crafting Recipes:%NL%Rejuvenation Potion}%CONTINUE%
-ItemDisplay[rvs FILTLVL>7]: {%NAME%}%CONTINUE%
+ItemDisplay[rvs FILTLVL>6]: {%NAME%}%CONTINUE%
 ItemDisplay[hp5]: %RED%!%WHITE%Hp{%WHITE%Super Healing Potion}%CONTINUE%
 ItemDisplay[mp5]: %BLUE%!%WHITE%Mp{%WHITE%Super Mana Potion}%CONTINUE%
 ItemDisplay[hp1]: %RED%!%WHITE%minor hp{%WHITE%Minor Healing Potion}%CONTINUE%

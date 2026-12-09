@@ -47,6 +47,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
 
 **Stricter (7)**
 - Same as Strict, plus it hides:
+  - Small (35%) rejuvenation potions. Full rejuvs still show on every level
   - Magic Large Charms
   - Ethereal magic crafting bases
   - Ethereal merc weapon bases
@@ -95,4 +96,4 @@ These rules only apply at character level 70 and up. Below that, every level wor
 - **Boots:** identified boots show their total resist (for example "95R") and a Dual, Tri or Quad Res line, from Roofoo's filter.
 - **Sounds:** Uber Ancients sigils play the "Over here!" sound. Lilith's Mirror, the Vial of Lightsong, the Skeleton Key and the Horadric Navigator share the Blood Raven thunder crash.
 - **Potential recolors:** unidentified uniques that can drop as a 5th Anniversary or Season 14 Special Edition skin get a gray `(recolor?)` tag. The filter can't see the skin itself, so it means "check this one." Earth Shifter shares its base with The Cranium Basher, so both get the tag.
-- **Unique tweaks:** No asterisks: Hawk Helm, Hurlbat (non-ethereal), Mithril Point, Mummified Trophy (Kalan's Legacy), Bone Knife, Fanged Knife, Greater Talons, Legend Spike, Luna, Mancatcher, Martel de Fer (non-ethereal), Tigulated Mail, Tomahawk (non-ethereal) and War Spike uniques. Toned down to 1 asterisk with no sound: Bramble Mitts, Blade Bow, Colossus Voulge (non-ethereal), Demon Heart, Ghost Wand, Giant Conch, Hellspawn Skull, ethereal Hurlbat, Hyperion, Matriarchal Pike, War Fist and Swirling Crystal uniques. The new Warriv's Warder and Spectral Plate uniques get the short hammer-on-anvil sound and 3 asterisks. Witchwild String gets 1 asterisk like Endlesshail. Sigon's Guard (set Tower Shield) and Steelclash (unique Kite Shield) get 1 asterisk as +2 skill prebuff shield bases once slammed with +1 skill.
+- **Unique tweaks:** No asterisks: Hawk Helm, Hurlbat (non-ethereal), Mithril Point, Mummified Trophy (Kalan's Legacy), Bone Knife, Fanged Knife, Greater Talons, Legend Spike, Luna, Mancatcher, Martel de Fer (non-ethereal), Tigulated Mail, Tomahawk (non-ethereal) and War Spike uniques. Toned down to 1 asterisk with no sound: Bramble Mitts, Blade Bow, Colossus Voulge (non-ethereal), Demon Heart, Ghost Wand, Giant Conch, Hellspawn Skull, ethereal Hurlbat, Hyperion, Matriarchal Pike, War Fist and Swirling Crystal uniques. Treads of Cthon (Chain Boots) gets 1 asterisk. The new Warriv's Warder and Spectral Plate uniques get the short hammer-on-anvil sound and 3 asterisks. Witchwild String gets 1 asterisk like Endlesshail. Sigon's Guard (set Tower Shield) and Steelclash (unique Kite Shield) get 1 asterisk as +2 skill prebuff shield bases once slammed with +1 skill.
