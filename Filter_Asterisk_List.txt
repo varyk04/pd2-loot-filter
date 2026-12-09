@@ -1,0 +1,316 @@
+VARYK'S KRYSZARD AND ROOFOO S14 FUSION: ITEMS WITH ASTERISKS
+Generated 2026-12-09 from the filter file. Counts are asterisks on EACH side of the name unless noted.
+Unique and set tiers apply to UNIDENTIFIED items, so the name you see on the ground is the base item name listed here.
+New grail finds override these tiers: any unique or set you have not found yet shows 3 purple/gold (unique) or purple/green (set) asterisks with a big border, except the 4-asterisk GG/Uber items, which keep their own look and get a [GRAIL] tag.
+
+======================================================================
+1 ASTERISK
+======================================================================
+
+Lower value PD2 uniques (sage, minimap marker)
+----------------------------------------------
+Unique items on these bases:
+
+  Arrows (exceptional)
+  Blade Bow
+  Bolts (exceptional)
+  Bramble Mitts
+  Colossus Sword
+  Colossus Voulge
+  Demon Heart
+  Ghost Spear
+  Ghost Wand
+  Giant Conch
+  Hellspawn Skull
+  Highland Blade
+  Hurlbat (ethereal only)
+  Hyperion
+  Jawbone Visor
+  Maiden Javelin (ethereal only)
+  Matriarchal Pike
+  War Fist
+  Wyrmhide Boots
+
+Lower value uniques (tan, minimap dot)
+--------------------------------------
+Unique items on these bases:
+
+  Ancient Armor
+  Ballista
+  Battle Cestus
+  Battle Gauntlets
+  Blade Barrier
+  Boneweave Boots
+  Champion Axe
+  Champion Sword
+  Chu-Ko-Nu
+  Colossus Crossbow
+  Cryptic Axe
+  Cryptic Sword
+  Decapitator
+  Destroyer Helm
+  Double Bow
+  Embossed Plate
+  Ghost Glaive
+  Glorious Axe
+  Grim Shield
+  Kite Shield
+  Light Gauntlets
+  Light Plate
+  Light Plated Boots
+  Mage Plate
+  Matriarchal Bow
+  Matriarchal Spear
+  Maul (ethereal only)
+  Mesh Boots
+  Mighty Scepter
+  Quarterstaff
+  Rune Staff
+  Rune Sword
+  Russet Armor
+  Scarabshell Boots (ethereal only)
+  Sharktooth Armor
+  Short Siege Bow
+  Swirling Crystal
+  Troll Nest
+  War Club (ethereal only)
+  War Gauntlets
+  Ward Bow
+  Wrist Sword
+  Yari (ethereal only)
+
+Lower value set items (white, minimap dot)
+------------------------------------------
+Set items on these bases:
+
+  Amulet
+  Ring
+  Tower Shield
+
+Other 1-asterisk items
+----------------------
+  Magic charms: Small, Large and Grand Charms (purple). Large Charms are hidden on 7 and 8
+  Runes Lum, Ko, Fal (tan)
+  Runes Lem, Pul, Um, Mal, Ist, Gul (red)
+  Pandemonium Talisman (gray)
+  Unidentified magic/rare/set/unique gear in the Stygian Caverns unique map (red, marks corrupted items)
+
+One asterisk AFTER the name only (not both sides)
+  Worldstone Shard, Catalyst Shard, Horadrim Scarab, Larzuk's Malus (orange)
+  Map orbs: Arcane, Zakarum, Angelic and Horadrim Orbs and their Infused versions, Cartographer's Orb, Orb of Destruction, Orb of Fortification (orange)
+  Items coded ivea, ivez, iveb, ived, iven, ivep, ives (orange; PD2 item names not confirmed)
+  Tainted Worldstone Shard (green)
+  Boss materials: Pure Demonic Essence, Black Soulstone, Prime Evil Soul, Ancient Bone Fragments, Splinter of the Void, Trang-Oul's Jawbone, Hellfire Ashes, and Lucion items (lucb, lucc, lucd) (red)
+  Sigils of Madawc, Talic and Korlic (red)
+  Maps: tier tag plus one asterisk ([T1] green, [T2] tan, [T3] orange, [D] dungeon red)
+  Superior armor with enhanced defense (blue) and superior weapons with enhanced damage (red)
+  Chipped, flawed and regular gems and skulls: one asterisk in brackets in the gem's color, e.g. Ruby [*]
+
+One asterisk BEFORE the name only
+  Scroll of Town Portal (blue) and Scroll of Identify (red)
+
+======================================================================
+2 ASTERISKS
+======================================================================
+
+  Magic jewels (tan/white)
+  Rare jewels, rings, amulets and circlets (tan/white)
+  Larzuk's Puzzlepiece (gray/yellow)
+  Vision of Terror, Voidstone and Lucion's equivalent (luca) (gray/red)
+  Relic of the Ancients (gray/red)
+
+======================================================================
+3 ASTERISKS
+======================================================================
+
+OK PD2 uniques (sage/dark green/gray, map marker)
+-------------------------------------------------
+Unique items on these bases:
+
+  Alpha Helm
+  Archon Plate
+  Arrows (elite)
+  Bolts (elite)
+  Colossus Girdle
+  Colossus Sword (ethereal only)
+  Diamond Mail
+  Dream Spirit
+  Ghost Spear (ethereal only)
+  Grand Matron Bow
+  Great Hauberk
+  Heater
+  Highland Blade (ethereal only)
+  Overseer Skull
+  Runic Talons
+  Sacred Targe
+  Shillelagh
+  Sun Spirit
+  Vortex Orb
+  Vortex Shield
+
+OK uniques (yellow/tan/gray, map marker)
+----------------------------------------
+Unique items on these bases:
+
+  Aegis
+  Armet
+  Balrog Skin
+  Battle Belt
+  Berserker Axe
+  Bloodlord Skull
+  Bone Visage
+  Boots
+  Caduceus
+  Ceremonial Javelin
+  Champion Axe (ethereal only)
+  Champion Sword (ethereal only)
+  Conqueror Crown
+  Demonhead
+  Demonhide Sash
+  Dusk Shroud
+  Earth Spirit
+  Eldritch Orb
+  Feral Claws
+  Fury Visor
+  Ghost Glaive (ethereal only)
+  Giant Thresher
+  Gilded Shield
+  Glorious Axe (ethereal only)
+  Grim Helm
+  Heirophant Trophy
+  Hyperion Spear (ethereal only)
+  Kraken Shell
+  Legendary Mallet
+  Lich Wand
+  Matriarchal Javelin
+  Matriarchal Spear (ethereal only)
+  Mesh Armor
+  Military Axe (ethereal only)
+  Mithril Coil
+  Myrmidon Greaves
+  Ogre Gauntlets
+  Ogre Maul (ethereal only)
+  Pavise
+  Phase Blade
+  Quarterstaff (ethereal only)
+  Russet Armor (ethereal only)
+  Sacred Rondache
+  Scourge
+  Serpentskin Armor
+  Shadow Plate
+  Sharkskin Belt
+  Sharkskin Boots
+  Siege Crossbow
+  Sky Spirit
+  Slayer Guard
+  Succubus Skull
+  Templar Coat
+  Thresher
+  Thunder Maul
+  Tiara
+  Tomahawk (ethereal only)
+  Tomb Wand
+  Totemic Mask
+  Vambraces
+  Vampirebone Gloves
+  Vampirefang Belt
+  War Belt
+  War Boots
+  War Pike
+  Ward
+  Winged Axe (ethereal only)
+  Winged Harpoon
+  Winged Helm
+  Winged Knife (ethereal only)
+  Wire Fleece
+  Zakarum Shield
+
+OK set items (dark green/green/white, map marker)
+-------------------------------------------------
+Set items on these bases:
+
+  Caduceus
+  Colossus Blade (ethereal only)
+  Colossus Sword (ethereal only)
+  Corona
+  Cryptic Sword (ethereal only)
+  Diadem
+  Lacquered Plate
+  Ogre Maul (ethereal only)
+  Sacred Armor
+  Scissors Suwayyah
+  Vortex Shield
+
+Other 3-asterisk items
+----------------------
+  New grail finds (purple/gold for uniques, purple/green for sets, big border)
+  Runes Vex and up: Vex, Ohm, Lo, Sur, Ber, Jah, Cham, Zod and beyond (green/purple/red, border)
+  Unique maps (red/green/yellow)
+  Larzuk's Puzzlebox (green/purple/red, border)
+  imrn, the unique/set reroll orb (green/purple/red, border)
+  Skeleton Key (gray/light gray/yellow)
+  Horadrim Almanac (gray/light gray/red) and Horadrim Navigator (gray/light gray/blue)
+
+======================================================================
+4 ASTERISKS
+======================================================================
+
+Uber uniques: "HOLY **** NAME **** MOLY" (rainbow, border)
+----------------------------------------------------------
+Unique items on these bases:
+
+  Band of Skulls
+  Bone Visage (only in map area 137)
+  Cage of the Unsullied
+  Conquest Sword
+  Lacquered Plate
+  Mirrored Boots
+  Scissors Suwayyah
+  The Third Eye
+
+GG PD2 uniques: "pick **** NAME **** up" (rainbow, border)
+----------------------------------------------------------
+Unique items on these bases:
+
+  Archon Plate (ethereal only)
+  Colossus Girdle (ethereal only)
+  Colossus Voulge (ethereal only)
+  Crusader Gauntlets
+  Guardian Crown
+  Seraph Rod
+
+GG uniques: "pick **** NAME **** up" (rainbow, border)
+------------------------------------------------------
+Unique items on these bases:
+
+  Amulet
+  Archon Staff
+  Battle Boots
+  Berserker Axe (ethereal only)
+  Colossus Blade
+  Corona
+  Diadem
+  Dimensional Shard
+  Hydra Bow
+  Legendary Mallet (ethereal only)
+  Martel de Fer (ethereal only)
+  Monarch
+  Ring
+  Sacred Armor
+  Shadow Plate (ethereal only)
+  Shako
+  Spiderweb Sash
+  Spired Helm
+  Thresher (ethereal only)
+  Thunder Maul (ethereal only)
+  Unearthed Wand
+  War Pike (ethereal only)
+
+======================================================================
+5 ASTERISKS
+======================================================================
+
+  Vial of Lightsong (green/sage/white/coral/red, border)
+  Lilith's Mirror (green/sage/white/coral/red, border)
+
+Not counted: the Rainbow Facet jewel uses rainbow lettering instead of asterisks, and shop-hunting hover notes use asterisks only inside the hover text.

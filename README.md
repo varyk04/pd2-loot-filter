@@ -24,7 +24,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
 - All rare armor, helms, gloves, boots, belts, rings, amulets, circlets and jewels show, except ethereal ones.
 - Regular rare shields: only Monarch, Aegis and Ward (the bases that can roll 4 sockets).
 - Magic weapons, armor, quivers, rings, amulets and circlets are hidden. Magic jewels and charms still show as in Kryszard's filter.
-- Crafting bases: ethereal magic elite weapons from the Ogre Maul, Thunder Maul, Legendary Mallet, Devil Star, War Pike, Winged Axe (Lacerator), Ghost Glaive, Balrog Spear, Hyperion Javelin and Winged Harpoon lines, item level 70+.
+- Crafting bases: ethereal magic weapons from the Maul, Great Maul, War Hammer, Morning Star, Pike, Balanced Axe (Winged Axe, the Lacerator base), Glaive, Short Spear, Javelin, Throwing Spear, Great Sword (Colossus Blade), Flamberge (Colossus Sword), Giant Sword (Balrog Blade) and Long Sword (Cryptic Sword) lines, item level 70+. Every tier shows, since bases can be upgraded after crafting.
 - Ethereal rares that are not weapons are hidden.
 - Arrows and quivers only show for Amazons.
 - Rare class items show at item level 70 and up. Your own class gets a minimap pin.
@@ -78,7 +78,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
   - Ethereal elite paladin shields (Exile, Shattered Wall) with 15+ all resist and enhanced defense, 0 or 4 sockets.
   - Merc runeword bases with 18%+ enhanced damage:
     - Rapture and Asylum: elite two-handers that can roll 6 sockets, except axes, with 0 or 6 sockets.
-    - Mist: elite bows and crossbows with 0 or 5 sockets.
+    - Mist: elite bows and crossbows that can roll 5+ sockets, with 0 or 5 sockets.
     - Madness, Faith and Wrath: elite weapons that can roll 4+ sockets, with 0 or 4 sockets.
   - Strict (6) only: ethereal merc weapon bases with 15%+ enhanced damage.
   - White items with class skills, using Kryszard's class skill rules (the same ones Recommended uses).
@@ -95,4 +95,4 @@ These rules only apply at character level 70 and up. Below that, every level wor
 - **Boots:** identified boots show their total resist (for example "95R") and a Dual, Tri or Quad Res line, from Roofoo's filter.
 - **Sounds:** Uber Ancients sigils play the "Over here!" sound. Lilith's Mirror, the Vial of Lightsong, the Skeleton Key and the Horadric Navigator share the Blood Raven thunder crash.
 - **Potential recolors:** unidentified uniques that can drop as a 5th Anniversary or Season 14 Special Edition skin get a gray `(recolor?)` tag. The filter can't see the skin itself, so it means "check this one." Earth Shifter shares its base with The Cranium Basher, so both get the tag.
-- **Unique tweaks:** Mithril Point and Bramble Mitts uniques are toned down (no sound, 1 asterisk). The new Warriv's Warder and Spectral Plate uniques get the short hammer-on-anvil sound and 3 asterisks. Witchwild String gets 1 asterisk like Endlesshail. Sigon's Guard (set Tower Shield) and Steelclash (unique Kite Shield) get 1 asterisk as +2 skill prebuff shield bases once slammed with +1 skill.
+- **Unique tweaks:** No asterisks: Hawk Helm, Hurlbat (non-ethereal), Mithril Point, Mummified Trophy (Kalan's Legacy), Bone Knife, Fanged Knife, Greater Talons, Legend Spike, Luna, Mancatcher, Martel de Fer (non-ethereal), Tigulated Mail, Tomahawk (non-ethereal) and War Spike uniques. Toned down to 1 asterisk with no sound: Bramble Mitts, Blade Bow, Colossus Voulge (non-ethereal), Demon Heart, Ghost Wand, Giant Conch, Hellspawn Skull, ethereal Hurlbat, Hyperion, Matriarchal Pike, War Fist and Swirling Crystal uniques. The new Warriv's Warder and Spectral Plate uniques get the short hammer-on-anvil sound and 3 asterisks. Witchwild String gets 1 asterisk like Endlesshail. Sigon's Guard (set Tower Shield) and Steelclash (unique Kite Shield) get 1 asterisk as +2 skill prebuff shield bases once slammed with +1 skill.
