@@ -59,11 +59,11 @@ Alias[PD2OKUNIETH1]: ((7cm OR 7fb OR 7st) UNI ETH !ID)
 //OK PD2 UNIQUES - Armors
 Alias[PD2OKUNI1]: ((drf OR utp OR ned OR ung OR drc OR paf OR dr6 OR uhc OR aqv3 OR cqv3 OR pab) UNI !ID)
 //OK PD2 UNIQUES - Weapons
-Alias[PD2OKUNI2]: ((uuc OR urs OR 7tw OR amc OR 6bs OR obe) UNI !ID)
+Alias[PD2OKUNI2]: ((uuc OR urs OR 7tw OR amc OR 6bs OR obe OR 7xf) UNI !ID)
 //Lower Value PD2 UNIQUES when ETH
-Alias[PD2LOWUNIETH1]: ((am5 OR 9b8) UNI ETH !ID)
+Alias[PD2LOWUNIETH1]: ((am5) UNI ETH !ID)
 //Lower Value PD2 UNIQUES
-Alias[PD2LOWUNI1]: ((ba6 OR ulb OR ulg OR 7cm OR 7fb OR aqv2 OR cqv2 OR 7st OR 6hb OR 7vo OR 7yw OR 7xf OR obd OR ame OR uhl OR neg OR urg) UNI !ID)
+Alias[PD2LOWUNI1]: ((ba6 OR ulb OR ulg OR 7cm OR 7fb OR aqv2 OR cqv2 OR 7st OR 6hb OR 7vo OR 7yw OR obd OR uhl OR neg OR urg) UNI !ID)
 //PD2 Uniques worth notifying
 Alias[PD2NOTIFYUNI1]: ((9ar OR ob6 OR am5 OR pa3 OR ba7 OR ob7) UNI !ID)
 
@@ -75,7 +75,7 @@ Alias[LODGGUNI1]: ((rin OR amu OR 6ws OR uar OR ulc OR urn OR uap OR ci3 OR xtb 
 //OK UNIQUES only when ETH - Armors
 Alias[LODOKUNIETH1]: ((xpl) UNI ETH !ID)
 //OK UNIQUES only when ETH - Weapons
-Alias[LODOKUNIETH2]: ((7gi OR 7m7 OR 7gl OR 7b8 OR 7bk OR 7ha OR 7b7 OR 7sr OR 9la OR 8ls OR 7ga OR amd) UNI ETH !ID)
+Alias[LODOKUNIETH2]: ((7gi OR 7m7 OR 7b8 OR 7bk OR 7ha OR 7b7 OR 7sr OR 9la OR 8ls OR 7ga OR amd) UNI ETH !ID)
 //belts
 Alias[LODOKUNI1]: ((ztb OR zlb OR zvb OR zhb OR umc OR uvc) UNI !ID)
 //armors
@@ -89,11 +89,11 @@ Alias[LODOKUNI5]: ((lbt OR xhb OR uhb OR xvb) UNI !ID)
 //shields
 Alias[LODOKUNI6]: ((nee OR pa9 OR nea OR uts OR uow OR xow OR pae OR nef OR pac) UNI !ID)
 //weapons
-Alias[LODOKUNI7]: ((7ts OR 7s8 OR 9bw OR 7wc OR 7bw OR 7ws OR 7fl OR 7cr OR 7gm OR ama OR obc OR amf OR 7wh OR 7p7 OR 7wa OR 7lw OR 8mx) UNI !ID)
+Alias[LODOKUNI7]: ((7ts OR 7s8 OR 9bw OR 7wc OR 7bw OR 7ws OR 7fl OR 7cr OR 7gm OR ama OR obc OR amf OR 7wh OR 7p7 OR 7wa OR 7lw OR 8mx OR 7bl OR xtg OR amd OR 8ws OR 6sw) UNI !ID)
 //OK/Lower Value UNIQUES only when ETH
-Alias[LODLOWUNIETH1]: ((mau OR 9st OR uvb OR 9m9) UNI ETH !ID)
+Alias[LODLOWUNIETH1]: ((mau OR uvb OR 9m9) UNI ETH !ID)
 //OK/Lower Value UNIQUES
-Alias[LODLOWUNI1]: ((7pa OR 7bt OR ltp OR xtp OR xth OR xpl OR xld OR 7b7 OR 8hx OR 7cs OR xmb OR tbt OR amb OR 7sc OR 7ls OR 6hx OR upk OR 7gl OR ush OR 8ls OR bad OR 6sw OR 8cb OR 8s8 OR kit OR 8ws OR tgl OR umb OR aar OR 9ls OR 7gi OR 7wb OR 7ga OR amd OR 8rx OR xtg OR xhg OR xsh OR oba OR mbt) UNI !ID)
+Alias[LODLOWUNI1]: ((7pa OR ltp OR xtp OR xth OR xpl OR xld OR 7b7 OR 7cs OR xmb OR tbt OR amb OR 7sc OR 7ls OR 6hx OR upk OR ush OR 8ls OR bad OR 8cb OR 8s8 OR kit OR tgl OR umb OR aar OR 9ls OR 7gi OR 7wb OR 7ga OR 8rx OR xhg OR xsh OR oba OR mbt OR uvb) UNI !ID)
 //Uniques worth notifying
 //Armors
 Alias[LODNOTIFYUNI1]: ((brs OR fld OR xkp OR xul OR xlm OR drb OR 9sp OR rng OR xng OR xui OR spl OR xmg OR xsk OR xml OR xlb OR xap OR xrs OR gth OR (BELT !(vbl OR hbl)) OR skp OR xhl OR xrn OR vbt OR uvb OR lgl OR vgl OR mgl OR hgl OR xlg OR xvg OR xts OR xrg OR xar) UNI !ID)
@@ -423,7 +423,7 @@ ItemDisplay[(PD2GGUNIETH1 OR PD2GGUNI1 OR LODGGUNIETH1 OR LODGGUNI1) !TOWN !(GRA
 //OK Armors
 ItemDisplay[(PD2OKUNI1 OR LODOKUNIETH1 OR LODOKUNI1 OR LODOKUNI2 OR LODOKUNI3 OR LODOKUNI4 OR LODOKUNI5 OR LODOKUNI6) !TOWN !(GRAILUNI OR GRAILSET)]: %SOUNDID-2585%%NAME%{%NAME%}%CONTINUE% //object_gibbet_impact - for equipment: armors
 //OK Weapons
-ItemDisplay[(PD2OKUNIETH1 OR LODOKUNIETH2 OR PD2OKUNI2 OR LODOKUNI7) !TOWN !(GRAILUNI OR GRAILSET)]: %SOUNDID-2594%%NAME%{%NAME%}%CONTINUE% //object_malus - for equipment: weapons (plus Warriv's Warder and Spectral Plate)
+ItemDisplay[(PD2OKUNIETH1 OR LODOKUNIETH2 OR PD2OKUNI2 OR LODOKUNI7) !TOWN !(GRAILUNI OR GRAILSET)]: %SOUNDID-2594%%NAME%{%NAME%}%CONTINUE% //object_malus - for equipment: weapons (plus Warriv's Warder, Spectral Plate and Battle Gauntlets)
 //OK Set items
 ItemDisplay[(OKSETETH1 OR OKSET1) !(GRAILUNI OR GRAILSET)]: %SOUNDID-1118%%NAME%{%NAME%}%CONTINUE% //greatermummy_unholybolt_cast - for good set items
 //Super Rare Items

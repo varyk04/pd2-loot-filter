@@ -23,12 +23,9 @@ Unique items on these bases:
   Giant Conch
   Hellspawn Skull
   Highland Blade
-  Hurlbat (ethereal only)
   Hyperion
   Jawbone Visor
   Maiden Javelin (ethereal only)
-  Matriarchal Pike
-  War Fist
   Wyrmhide Boots
 
 Lower value uniques (tan, minimap dot)
@@ -36,9 +33,7 @@ Lower value uniques (tan, minimap dot)
 Unique items on these bases:
 
   Ancient Armor
-  Ballista
   Battle Cestus
-  Battle Gauntlets
   Blade Barrier
   Boneweave Boots
   Chain Boots
@@ -48,11 +43,9 @@ Unique items on these bases:
   Colossus Crossbow
   Cryptic Axe
   Cryptic Sword
-  Decapitator
   Destroyer Helm
   Double Bow
   Embossed Plate
-  Ghost Glaive
   Glorious Axe
   Grim Shield
   Kite Shield
@@ -61,24 +54,20 @@ Unique items on these bases:
   Light Plated Boots
   Mage Plate
   Matriarchal Bow
-  Matriarchal Spear
   Maul (ethereal only)
   Mesh Boots
   Mighty Scepter
   Quarterstaff
-  Rune Staff
   Rune Sword
   Russet Armor
-  Scarabshell Boots (ethereal only)
+  Scarabshell Boots
   Sharktooth Armor
   Short Siege Bow
   Swirling Crystal
   Troll Nest
   War Club (ethereal only)
   War Gauntlets
-  Ward Bow
   Wrist Sword
-  Yari (ethereal only)
 
 Lower value set items (white, minimap dot)
 ------------------------------------------
@@ -148,6 +137,7 @@ Unique items on these bases:
   Sun Spirit
   Vortex Orb
   Vortex Shield
+  War Fist
 
 OK uniques (yellow/tan/gray, map marker)
 ----------------------------------------
@@ -157,6 +147,7 @@ Unique items on these bases:
   Armet
   Balrog Skin
   Battle Belt
+  Battle Gauntlets
   Berserker Axe
   Bloodlord Skull
   Bone Visage
@@ -173,7 +164,6 @@ Unique items on these bases:
   Eldritch Orb
   Feral Claws
   Fury Visor
-  Ghost Glaive (ethereal only)
   Giant Thresher
   Gilded Shield
   Glorious Axe (ethereal only)
@@ -181,10 +171,11 @@ Unique items on these bases:
   Heirophant Trophy
   Hyperion Spear (ethereal only)
   Kraken Shell
+  Legend Spike
   Legendary Mallet
   Lich Wand
   Matriarchal Javelin
-  Matriarchal Spear (ethereal only)
+  Matriarchal Spear
   Mesh Armor
   Military Axe (ethereal only)
   Mithril Coil
@@ -194,6 +185,7 @@ Unique items on these bases:
   Pavise
   Phase Blade
   Quarterstaff (ethereal only)
+  Rune Staff
   Russet Armor (ethereal only)
   Sacred Rondache
   Scourge
@@ -219,6 +211,7 @@ Unique items on these bases:
   War Boots
   War Pike
   Ward
+  Ward Bow
   Winged Axe (ethereal only)
   Winged Harpoon
   Winged Helm
