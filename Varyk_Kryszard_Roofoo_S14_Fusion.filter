@@ -3287,10 +3287,10 @@ ItemDisplay[WEAPON RARE !ID !(TOWN OR INVENTORY OR STASH OR CUBE OR EQUIPPED OR 
 ItemDisplay[uar ETH NMAG !INF !RW ED>0 (SOCK=0 OR SOCK=4) FILTLVL>5 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
 //Strict: ethereal elite body armor with enhanced defense, 0 or 4 sockets
 ItemDisplay[CHEST ELT ETH NMAG !INF !RW ED>0 (SOCK=0 OR SOCK=4) FILTLVL~6-7 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
-//Strict: any body armor with 18%+ enhanced defense and 3 or 4 sockets
-ItemDisplay[CHEST NMAG !INF !RW ED>17 SOCK~3-4 FILTLVL~6-7 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
-//Strict: non-elite body armor with 18%+ enhanced defense and 0 sockets
-ItemDisplay[CHEST !ELT NMAG !INF !RW ED>17 SOCK=0 FILTLVL~6-7 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
+//Strict and Stricter: elite body armor with 18%+ enhanced defense and 3 or 4 sockets
+ItemDisplay[CHEST ELT NMAG !INF !RW ED>17 SOCK~3-4 FILTLVL~6-7 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
+//Non-elite body armor with 0, 3 or 4 sockets: 18%+ enhanced defense on Strict, 20%+ on Stricter (Mage Plate has its own rule below)
+ItemDisplay[CHEST !ELT NMAG !INF !RW ED>17 (SOCK=0 OR SOCK~3-4) (FILTLVL=6 OR ED>19) FILTLVL~6-7 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
 //Strict: Mage Plate with enhanced defense, 0 or 3 sockets
 ItemDisplay[xtp NMAG !INF !RW ED>0 (SOCK=0 OR SOCK=3) FILTLVL~6-7 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
 //Strict: Demonhead, Bone Visage and Corona with 15%+ enhanced defense, 0 or 3 sockets

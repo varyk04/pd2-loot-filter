@@ -71,8 +71,8 @@ These rules only apply at character level 70 and up. Below that, every level wor
   - White items with class skills.
 - Strict and Stricter (6 and 7): sellable and runeword bases.
   - Ethereal elite body armor with enhanced defense, 0 or 4 sockets.
-  - Any body armor with 18%+ enhanced defense and 3 or 4 sockets.
-  - Non-elite body armor with 18%+ enhanced defense and 0 sockets.
+  - Elite body armor with 18%+ enhanced defense and 3 or 4 sockets.
+  - Non-elite body armor with 0, 3 or 4 sockets: 18%+ enhanced defense on Strict, 20%+ on Stricter.
   - Mage Plate with enhanced defense, 0 or 3 sockets.
   - Demonhead, Bone Visage and Corona with 15%+ enhanced defense, 0 or 3 sockets.
   - Paladin shields with 28+ all resist and enhanced defense, 0 or 4 sockets.
