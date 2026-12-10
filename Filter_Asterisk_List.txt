@@ -1,5 +1,6 @@
 VARYK'S KRYSZARD AND ROOFOO S14 FUSION: ITEMS WITH ASTERISKS
 Generated 2026-12-09 from the filter file. Counts are asterisks on EACH side of the name unless noted.
+Tier tuning by Varyk with a huge amount of help from JuxtAPoser.
 Unique and set tiers apply to UNIDENTIFIED items, so the name you see on the ground is the base item name listed here.
 New grail finds override these tiers: any unique or set you have not found yet shows 3 purple/gold (unique) or purple/green (set) asterisks with a big border, except the 4-asterisk GG/Uber items, which keep their own look and get a [GRAIL] tag.
 
@@ -11,6 +12,7 @@ Lower value PD2 uniques (sage, minimap marker)
 ----------------------------------------------
 Unique items on these bases:
 
+  Archon Plate
   Arrows (exceptional)
   Blade Bow
   Bolts (exceptional)
@@ -21,11 +23,14 @@ Unique items on these bases:
   Ghost Spear
   Ghost Wand
   Giant Conch
+  Great Hauberk
+  Heater
   Hellspawn Skull
   Highland Blade
   Hyperion
   Jawbone Visor
   Maiden Javelin (ethereal only)
+  Runic Talons
   Wyrmhide Boots
 
 Lower value uniques (tan, minimap dot)
@@ -33,48 +38,86 @@ Lower value uniques (tan, minimap dot)
 Unique items on these bases:
 
   Ancient Armor
+  Balrog Blade
   Battle Cestus
   Blade Barrier
+  Bloodlord Skull
   Boneweave Boots
   Chain Boots
   Champion Axe
   Champion Sword
+  Chaos Armor
   Chu-Ko-Nu
   Colossus Crossbow
   Cryptic Axe
   Cryptic Sword
+  Demon Crossbow
+  Demonhide Boots
   Destroyer Helm
   Double Bow
   Embossed Plate
+  Flamberge
+  Full Plate Mail
+  Fury Visor
+  Gauntlets
   Glorious Axe
+  Gothic Bow
+  Gothic Plate
+  Grand Crown
+  Great Sword
+  Grim Helm
   Grim Shield
+  Heavy Bracers
+  Heavy Gloves
   Kite Shield
+  Large Siege Bow
+  Leather Gloves
+  Lich Wand
+  Light Belt
   Light Gauntlets
   Light Plate
   Light Plated Boots
+  Linked Mail
   Mage Plate
+  Martel de Fer (ethereal only)
   Matriarchal Bow
   Maul (ethereal only)
   Mesh Boots
   Mighty Scepter
+  Ogre Maul
   Quarterstaff
   Rune Sword
   Russet Armor
   Scarabshell Boots
+  Sharkskin Gloves
   Sharktooth Armor
   Short Siege Bow
+  Siege Crossbow
+  Succubus Skull
   Swirling Crystal
+  Tomahawk (ethereal only)
+  Tomb Wand
   Troll Nest
   War Club (ethereal only)
   War Gauntlets
+  War Hat
+  Winged Harpoon
+  Winged Knife
   Wrist Sword
 
 Lower value set items (white, minimap dot)
 ------------------------------------------
 Set items on these bases:
 
-  Amulet
+  Cantor Trophy
+  Colossus Blade (ethereal only)
+  Colossus Sword (ethereal only)
+  Heavy Bracers
+  Lacquered Plate
+  Ornate Armor
   Ring
+  Sacred Armor
+  Scissors Suwayyah
   Tower Shield
 
 Other 1-asterisk items
@@ -118,21 +161,21 @@ OK PD2 uniques (sage/dark green/gray, map marker)
 Unique items on these bases:
 
   Alpha Helm
-  Archon Plate
   Arrows (elite)
   Bolts (elite)
   Colossus Girdle
   Colossus Sword (ethereal only)
+  Colossus Voulge (ethereal only)
+  Crusader Gauntlets
   Diamond Mail
+  Divine Scepter
   Dream Spirit
-  Ghost Spear (ethereal only)
   Grand Matron Bow
-  Great Hauberk
-  Heater
+  Guardian Crown
   Highland Blade (ethereal only)
   Overseer Skull
-  Runic Talons
   Sacred Targe
+  Seraph Rod
   Shillelagh
   Sun Spirit
   Vortex Orb
@@ -149,11 +192,8 @@ Unique items on these bases:
   Battle Belt
   Battle Gauntlets
   Berserker Axe
-  Bloodlord Skull
   Bone Visage
-  Boots
   Caduceus
-  Ceremonial Javelin
   Champion Axe (ethereal only)
   Champion Sword (ethereal only)
   Conqueror Crown
@@ -163,25 +203,21 @@ Unique items on these bases:
   Earth Spirit
   Eldritch Orb
   Feral Claws
-  Fury Visor
   Giant Thresher
   Gilded Shield
-  Glorious Axe (ethereal only)
-  Grim Helm
-  Heirophant Trophy
+  Hydra Bow
   Hyperion Spear (ethereal only)
   Kraken Shell
   Legend Spike
   Legendary Mallet
-  Lich Wand
   Matriarchal Javelin
   Matriarchal Spear
   Mesh Armor
   Military Axe (ethereal only)
   Mithril Coil
+  Monarch
   Myrmidon Greaves
   Ogre Gauntlets
-  Ogre Maul (ethereal only)
   Pavise
   Phase Blade
   Quarterstaff (ethereal only)
@@ -193,16 +229,12 @@ Unique items on these bases:
   Shadow Plate
   Sharkskin Belt
   Sharkskin Boots
-  Siege Crossbow
   Sky Spirit
   Slayer Guard
-  Succubus Skull
   Templar Coat
   Thresher
   Thunder Maul
   Tiara
-  Tomahawk (ethereal only)
-  Tomb Wand
   Totemic Mask
   Vambraces
   Vampirebone Gloves
@@ -213,26 +245,16 @@ Unique items on these bases:
   Ward
   Ward Bow
   Winged Axe (ethereal only)
-  Winged Harpoon
   Winged Helm
   Winged Knife (ethereal only)
   Wire Fleece
-  Zakarum Shield
 
 OK set items (dark green/green/white, map marker)
 -------------------------------------------------
 Set items on these bases:
 
   Caduceus
-  Colossus Blade (ethereal only)
-  Colossus Sword (ethereal only)
   Corona
-  Cryptic Sword (ethereal only)
-  Diadem
-  Lacquered Plate
-  Ogre Maul (ethereal only)
-  Sacred Armor
-  Scissors Suwayyah
   Vortex Shield
 
 Other 3-asterisk items
@@ -268,10 +290,6 @@ Unique items on these bases:
 
   Archon Plate (ethereal only)
   Colossus Girdle (ethereal only)
-  Colossus Voulge (ethereal only)
-  Crusader Gauntlets
-  Guardian Crown
-  Seraph Rod
 
 GG uniques: "pick **** NAME **** up" (rainbow, border)
 ------------------------------------------------------
@@ -285,10 +303,8 @@ Unique items on these bases:
   Corona
   Diadem
   Dimensional Shard
-  Hydra Bow
+  Glorious Axe (ethereal only)
   Legendary Mallet (ethereal only)
-  Martel de Fer (ethereal only)
-  Monarch
   Ring
   Sacred Armor
   Shadow Plate (ethereal only)

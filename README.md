@@ -90,13 +90,33 @@ These rules only apply at character level 70 and up. Below that, every level wor
   - Merc runeword bases as above, ethereal only (bow and crossbow bases still show).
   - Fist of the Heavens scepters as above. Other class skill bases are hidden.
 
+## Set strictness
+Applies at character level 70 and up. New grail finds always show, and set amulets and rings always show since their bases are shared between sets.
+
+**Hidden on Strict (6) and up:** Civerb's, Hsarus', Cleglaw's, Iratha's (coil and belt only; the gloves and amulet still show), Isenhart's, Vidala's, Milabrega's, Cathan's, Tancred's (Hobnails still show), Sigon's (the shield still shows), Infernal, Berserker's, Death's (the belt still shows), Angelic, Arctic, Arcanna's, Aldur's (the helm still shows), Orphan's Call (Wihtstan's and Wilhelm's; Guillaume's and Magnus' still show), Hwanin's (the belt shows on 6 only), non-ethereal Bul-Kathos'.
+
+**Also hidden on Stricter (7) and up:** Hwanin's belt, M'avina's, Disciple (Laying of Hands and Rite of Passage still show), Heaven's Brethren mace and armor (Ondal's and Taebaek's still show), Sazabi's, Naj's Puzzler, Sander's gloves and wand.
+
+**Also hidden on Max-Strictness (8):** Natalya's, Immortal King, Tal Rasha's.
+
+**Always shown:** Griswold's, Trang-Oul's, Cow King's, ethereal Bul-Kathos', and the pieces noted above.
+
+Shared bases mean a few small overlaps: Hsarus' belt shows on 6 (same base as Hwanin's), Arctic Mitts show (same base as Iratha's Cuff), Sander's cap hides from 6 (same base as Infernal Cranium) and Sander's boots always show (same base as Cow King's Hoofs).
+
 ## Other additions
 - **Season 14:** new maps (The Poisoned Well, The Fortress of Aranoch, The Descent from Mount Arreat), new town areas, new uniques (Spectral Plate, Warriv's Warder) and new runewords (Madness, Finesse, Deception, Jealousy).
 - **Map tooltips:** monster immunities checked against the PD2 wiki for all tier 1 to 3 maps, including Kyovashad's new fire, lightning and magic immunes.
 - **Boots:** identified boots show their total resist (for example "95R") and a Dual, Tri or Quad Res line, from Roofoo's filter.
 - **Sounds:** Uber Ancients sigils play the "Over here!" sound. Lilith's Mirror, the Vial of Lightsong, the Skeleton Key and the Horadric Navigator share the Blood Raven thunder crash.
 - **Potential recolors:** unidentified uniques that can drop as a 5th Anniversary or Season 14 Special Edition skin get a gray `(recolor?)` tag. The filter can't see the skin itself, so it means "check this one." Earth Shifter shares its base with The Cranium Basher, so both get the tag.
-- **Unique tweaks** (by base name, since that's what shows on the ground):
-  - No asterisks: Hawk Helm, Hurlbat, Mithril Point, Mummified Trophy (Kalan's Legacy), Bone Knife, Fanged Knife, Greater Talons, Luna, Mancatcher, Martel de Fer (non-ethereal), Tigulated Mail, Tomahawk (non-ethereal), War Spike, Matriarchal Pike, Ballista, Decapitator, Ghost Glaive and Yari. Ballista and Decapitator still get the (recolor?) tag.
-  - 1 asterisk, no sound: Bramble Mitts, Blade Bow, Colossus Voulge (non-ethereal), Demon Heart, Ghost Wand, Giant Conch, Hellspawn Skull, Hyperion, Swirling Crystal, Kite Shield (Steelclash), Short Siege Bow, Chain Boots (Treads of Cthon), and ethereal and non-ethereal Scarabshell Boots.
-  - 3 asterisks with the short hammer sound: Legend Spike (Ghostflame), War Fist (Whispering Mirage), Battle Gauntlets, Matriarchal Spear, Rune Staff (Skull Collector), Ward Bow (Widowmaker), Heater (Warriv's Warder) and Great Hauberk (Spectral Plate).
+- **Unique and set tweaks** (by base name, since that's what shows on the ground; see Filter_Asterisk_List.txt for the full list):
+  - No asterisks: Hawk Helm, Hurlbat, Mithril Point, Mummified Trophy (Kalan's Legacy), Bone Knife, Fanged Knife, Greater Talons, Luna, Mancatcher, Martel de Fer (non-ethereal), Tigulated Mail, Tomahawk (non-ethereal), War Spike, Matriarchal Pike, Ballista, Decapitator, Ghost Glaive, Yari, Boots (Hotspur), Heirophant Trophy (Homunculus), Ceremonial Javelin (Titan's Revenge) and Zakarum Shield (Dragonscale). Ballista and Decapitator still get the (recolor?) tag.
+  - 1 asterisk, no sound: Archon Plate (non-ethereal), Ghost Spear (Uldyssian's Awakening, incl. ethereal), Great Hauberk (Spectral Plate), Heater (Warriv's Warder), Runic Talons, Bloodlord Skull, Fury Visor, Lich Wand, Ogre Maul (Windhammer, incl. ethereal), Grim Helm (Vampire Gaze), Siege Crossbow, Succubus Skull, Tomb Wand, ethereal Tomahawk, Winged Harpoon, ethereal Martel de Fer, Large Siege Bow (Cliffkiller), Gothic Bow (Goldstrike Arch), Bramble Mitts, Blade Bow, Colossus Voulge (non-ethereal), Demon Heart, Ghost Wand, Giant Conch, Hellspawn Skull, Hyperion, Swirling Crystal, Kite Shield (Steelclash), Short Siege Bow, Chain Boots (Treads of Cthon), Scarabshell Boots, plus these that had no display before: Leather Gloves (Hand of Broc), Heavy Gloves (Bloodfist), Light Belt (Snakecord), Full Plate Mail (Goldskin), Great Sword (The Patriarch), Flamberge (Ripsaw), War Hat (Peasant Crown), Demonhide Boots (Infernostride), Gauntlets (Frostburn), Gothic Plate (Rattlecage), Sharkskin Gloves (Gravepalm), Linked Mail (Spirit Forge), Heavy Bracers (Ghoulhide), Grand Crown (Crown of Thieves), Chaos Armor (Black Hades), Balrog Blade (Flamebellow), Demon Crossbow (Gut Siphon) and non-ethereal Winged Knife (Warshrike; ethereal stays at 3).
+  - 3 asterisks with the short hammer sound: Legend Spike (Ghostflame), War Fist (Whispering Mirage), Battle Gauntlets, Matriarchal Spear, Rune Staff (Skull Collector), Ward Bow (Widowmaker), Hydra Bow (Windforce), Divine Scepter (Hand of Blessed Light), Seraph Rod (Akarat's Devotion) and ethereal Colossus Voulge.
+  - Down from the 4-asterisk "pick up" display to 3: Crusader Gauntlets, Guardian Crown (Raekor's Virtue), Monarch (Stormshield) and ethereal Colossus Voulge. Up to 4: ethereal Glorious Axe (Executioner's Justice).
+  - Sets: Corona, Caduceus and Vortex Shield stay at 3. Lacquered Plate, Sacred Armor, Scissors Suwayyah, ethereal Colossus Blade and Colossus Sword, set rings, Tower Shield (Sigon's), Ornate Plate (Griswold's Heart), Heavy Bracers (Trang-Oul's Claws) and Cantor Trophy (Trang-Oul's Wing) get 1. Set amulets, Diadem (M'avina's) and ethereal Cryptic Sword get none.
+
+## Credits
+- Kryszard, for the base filter.
+- Roofoo, for the Holy Grail alerts.
+- JuxtAPoser, for a huge amount of feedback on strictness, bases, unique tiers and sets. Most of the tuning in this filter came from his notes.
