@@ -19,7 +19,7 @@ ItemDisplayFilterName[]: Stricter Filter
 ItemDisplayFilterName[]: Max-Strictness Filter
 
 //Show info about current Filter Level in description of Horadric Cube
-ItemDisplay[box]:%NAME%{%NAME%%NL%%GRAY%item.filter ver 14.0.2 S14 grail merge %BLACK%| %GRAY% updated: 2026-12-08}%CONTINUE%
+ItemDisplay[box]:%NAME%{%NAME%%NL%%GRAY%item.filter ver 14.0.2 S14 grail merge %BLACK%| %GRAY% updated: 2026-12-09}%CONTINUE%
 ItemDisplay[box FILTLVL=0]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%0 - %TAN%Show All Items%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 ItemDisplay[box FILTLVL=1]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%1 - %TAN%Hide Just Trash Items%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 ItemDisplay[box FILTLVL=2]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%2 - %TAN%More Notify%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
@@ -27,7 +27,7 @@ ItemDisplay[box FILTLVL=3]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Setting
 ItemDisplay[box FILTLVL=4]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%4 - %TAN%Recommended%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 ItemDisplay[box FILTLVL=5]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%5 - %TAN%Recommended %WHITE%- %RED%w/o Potions%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 ItemDisplay[box FILTLVL=6]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%6 - %ORANGE%Strict Filter %WHITE%- %RED%w/o Potions and Flawless Gems/Skulls %WHITE%(Rejuvs still show)%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
-ItemDisplay[box FILTLVL=7]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%7 - %ORANGE%Stricter Filter %WHITE%- %RED%Strict, minus 35% rejuvs, magic Large Charms, merc and crafting bases and own-class pelts/paladin shields (see README)%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
+ItemDisplay[box FILTLVL=7]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%7 - %ORANGE%Stricter Filter %WHITE%- %RED%See README for details%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 ItemDisplay[box FILTLVL=8]: %NAME%{%NAME%%NL%%WHITE%You Can Change it in Settings%NL%8 - %RED%Max-Strictness Filter%NL%%TAN% Note%WHITE%: Kryszard's PD2 Loot-Filter level:%NL%}
 
 //DEFINE ALIASES
@@ -112,7 +112,8 @@ Alias[NOTIFYSET1]: (((ARMOR OR WEAPON OR QUIVER) (EXC OR ELT OR ci0 OR ba5 OR lb
 
 //NMAG ITEMS WITH ED TO SHOW EXACT ED VALUES 
 //Armors
-Alias[EDARMOR]: ((((CHEST OR (HELM !(BAR OR DRU)) OR (SHIELD !(DIN OR NEC))) ELT) OR (DIN (RES>19 OR AR>100)) OR (gth OR ful OR aar) OR (xng OR xcl OR xhn OR xrs OR xpl OR xlt OR xld OR xtp) OR ci3 OR xsh OR xpk OR xhm OR (RW ARMOR)) !SOCK=1 !INF SUP NMAG ED>4)
+//Varyk: any body armor with 18%+ enhanced defense also shows its ED% (matches the Strict base rules)
+Alias[EDARMOR]: ((((CHEST OR (HELM !(BAR OR DRU)) OR (SHIELD !(DIN OR NEC))) ELT) OR (CHEST ED>17) OR (DIN (RES>19 OR AR>100)) OR (gth OR ful OR aar) OR (xng OR xcl OR xhn OR xrs OR xpl OR xlt OR xld OR xtp) OR ci3 OR xsh OR xpk OR xhm OR (RW ARMOR)) !SOCK=1 !INF SUP NMAG ED>4)
 //Weapons
 Alias[EDWEAPON]: ((((WEAPON !SIN !SOR !WAND !SCEPTER !STAFF !(clb OR 9cl OR 7cl OR spc OR 9sp OR 7sp) !DAGGER) ELT) OR 8rx OR (RW WEAPON)) !SOCK=1 !INF SUP NMAG ED>4)
 
@@ -3297,8 +3298,8 @@ ItemDisplay[(7wc OR 7pa OR 7s8 OR 7vo OR 7h7 OR 7tr OR 7br OR 7st OR 7o7 OR 7sr 
 ItemDisplay[WEAPON ELT MAXSOCKETS>5 !(7la OR 7ba OR 7bt OR 7ga OR 7gi) NMAG !INF !RW ED>17 (SOCK=0 OR SOCK=6) FILTLVL>5 (FILTLVL~6-7 OR ETH OR BOW OR XBOW) CLVL>69]: %DOT-D6%%NAME%{%NAME%}
 //Mist (5 sockets): elite bows and crossbows that can roll 5+ sockets
 ItemDisplay[(BOW OR XBOW) ELT MAXSOCKETS>4 NMAG !INF !RW ED>17 (SOCK=0 OR SOCK=5) FILTLVL>5 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
-//Madness, Faith, Wrath (4 sockets): elite weapons that can roll 4+ sockets (Faith and Wrath are bows/crossbows, covered here)
-ItemDisplay[WEAPON ELT MAXSOCKETS>3 NMAG !INF !RW ED>17 (SOCK=0 OR SOCK=4) FILTLVL>5 (FILTLVL~6-7 OR ETH OR BOW OR XBOW) CLVL>69]: %DOT-D6%%NAME%{%NAME%}
+//Madness, Faith, Wrath (4 sockets): elite weapons that can roll 4+ sockets, except Highland Blade (Faith and Wrath are bows/crossbows, covered here)
+ItemDisplay[WEAPON ELT MAXSOCKETS>3 !7cm NMAG !INF !RW ED>17 (SOCK=0 OR SOCK=4) FILTLVL>5 (FILTLVL~6-7 OR ETH OR BOW OR XBOW) CLVL>69]: %DOT-D6%%NAME%{%NAME%}
 //Strict (6) and up: white Fist of the Heavens scepters (any scepter) that also roll Redemption, Holy Bolt or Holy Nova
 ItemDisplay[SCEPTER SK121>0 (SK124>0 OR SK101>0 OR SK364>0) NMAG !RW FILTLVL>5 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
 //Strict and Stricter (6 and 7): white items with class skills fall through to Kryszard's class skill rules (same as Recommended). Every other plain base is hidden. Max: all hidden

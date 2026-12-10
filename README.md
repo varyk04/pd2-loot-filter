@@ -80,7 +80,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
   - Merc runeword bases with 18%+ enhanced damage:
     - Rapture and Asylum: elite two-handers that can roll 6 sockets, except axes, with 0 or 6 sockets.
     - Mist: elite bows and crossbows that can roll 5+ sockets, with 0 or 5 sockets.
-    - Madness, Faith and Wrath: elite weapons that can roll 4+ sockets, with 0 or 4 sockets.
+    - Madness, Faith and Wrath: elite weapons that can roll 4+ sockets (except Highland Blade), with 0 or 4 sockets.
   - Strict (6) only: ethereal merc weapon bases with 15%+ enhanced damage.
   - White items with class skills, using Kryszard's class skill rules (the same ones Recommended uses).
   - Fist of the Heavens scepters (any scepter) that also roll Redemption, Holy Bolt or Holy Nova. These also show on Max-Strictness.
