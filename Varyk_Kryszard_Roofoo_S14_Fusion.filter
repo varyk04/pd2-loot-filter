@@ -52,7 +52,9 @@ Alias[KNOWNMAPS]: (t11 OR t12 OR t13 OR t14 OR t15 OR t16 OR t17 OR t21 OR t22 O
 Alias[PD2UBERUNI1]: (((uh9 MAPID=137) OR uth OR utb OR 7bs OR 7qr) UNI !ID)
 Alias[PD2UBERUNI2]: ((rar OR rbe OR ram) UNI !ID)
 //GG PD2 UNIQUES only when ETH
-Alias[PD2GGUNIETH1]: ((utp OR uhc) UNI ETH !ID)
+Alias[PD2GGUNIETH1]: ((utp OR uhc OR 7wh OR uul OR 7b7) UNI ETH !ID)
+//Varyk: true GG uniques get the orange "pick up" display: Death's Web, Veil of Steel, Griffon's Eye, Tyrael's Might (plus the ethereal ones above: Schaefer's/Stone Crusher, Steel Carapace, Doombringer)
+Alias[PD2GGUNI1]: ((7gw OR uhm OR ci3 OR uar) UNI !ID)
 //GG PD2 UNIQUES
 //OK PD2 UNIQUES only when ETH - Weapons
 Alias[PD2OKUNIETH1]: ((7cm OR 7fb OR 7vo) UNI ETH !ID)
@@ -69,13 +71,13 @@ Alias[PD2NOTIFYUNI1]: ((9ar OR ob6 OR am5 OR pa3 OR ba7 OR ob7) UNI !ID)
 
 //LOD UNIQUES
 //GG UNIQUES only when ETH
-Alias[LODGGUNIETH1]: ((7gm OR 7s8 OR 7p7 OR 7wa OR 7wh OR uul OR 7gi) UNI ETH !ID)
+Alias[LODGGUNIETH1]: ((7gm OR 7s8 OR 7p7 OR 7wa OR 7gi) UNI ETH !ID)
 //GG UNIQUES
-Alias[LODGGUNI1]: ((rin OR amu OR 6ws OR uar OR ulc OR urn OR uap OR ci3 OR xtb OR 7gw OR obf OR uhm OR 7gd) UNI !ID)
+Alias[LODGGUNI1]: ((rin OR amu OR 6ws OR ulc OR urn OR uap OR xtb OR obf OR 7gd) UNI !ID)
 //OK UNIQUES only when ETH - Armors
 Alias[LODOKUNIETH1]: ((xpl) UNI ETH !ID)
 //OK UNIQUES only when ETH - Weapons
-Alias[LODOKUNIETH2]: ((7b8 OR 7bk OR 7b7 OR 7sr OR 9la OR 8ls OR 7ga OR amd) UNI ETH !ID)
+Alias[LODOKUNIETH2]: ((7b8 OR 7bk OR 7sr OR 9la OR 8ls OR 7ga OR amd) UNI ETH !ID)
 //belts
 Alias[LODOKUNI1]: ((ztb OR zlb OR zvb OR zhb OR umc OR uvc OR uit) UNI !ID)
 //armors
@@ -386,7 +388,7 @@ Alias[GRAILUNI]: ((UNI !(msf OR hst OR hfh OR qf1 OR qf2 OR vip OR g33 OR d33 OR
 //GRAILSET: unidentified set item you have not discovered yet
 Alias[GRAILSET]: (SET !(ID OR (t51 OR t52 OR t53 OR t54 OR t55 OR t56 OR t57 OR t58) OR (jew !ID)) !ALLDISCOVERED)
 //Items that keep Kryszard's big GG/Uber display (they still get the [GRAIL] tag)
-Alias[KRYZBIG]: (PD2UBERUNI1 OR PD2UBERUNI2 OR PD2GGUNIETH1 OR LODGGUNIETH1 OR LODGGUNI1)
+Alias[KRYZBIG]: (PD2UBERUNI1 OR PD2UBERUNI2 OR PD2GGUNIETH1 OR PD2GGUNI1 OR LODGGUNIETH1 OR LODGGUNI1)
 
 //VARYK STRICTNESS RULES (S14 Fusion) - base lists, all difficulties of each line
 Alias[VKCLASSILVL]: (ALVL>69 OR CRAFTALVL>69)
@@ -420,7 +422,7 @@ ItemDisplay[(RUNE~20-25 OR lpp) !TOWN]: %SOUNDID-248%%NAME%{%NAME%}%CONTINUE% //
 //UBER SUPER RARE UNIQUES
 ItemDisplay[(PD2UBERUNI1 OR PD2UBERUNI2) !TOWN !(GRAILUNI OR GRAILSET)]: %SOUNDID-27%%NAME%{%NAME%}%CONTINUE% //quest_anyasteam - for Uber Items
 //GG Items
-ItemDisplay[(PD2GGUNIETH1 OR LODGGUNIETH1 OR LODGGUNI1) !TOWN !(GRAILUNI OR GRAILSET)]: %SOUNDID-34%%NAME%{%NAME%}%CONTINUE% //quest_hellforge_place - for GG's
+ItemDisplay[(PD2GGUNIETH1 OR PD2GGUNI1 OR LODGGUNIETH1 OR LODGGUNI1) !TOWN !(GRAILUNI OR GRAILSET)]: %SOUNDID-34%%NAME%{%NAME%}%CONTINUE% //quest_hellforge_place - for GG's
 //OK Armors
 ItemDisplay[(PD2OKUNI1 OR LODOKUNIETH1 OR LODOKUNI1 OR LODOKUNI2 OR LODOKUNI3 OR LODOKUNI4 OR LODOKUNI5 OR LODOKUNI6) !TOWN !(GRAILUNI OR GRAILSET)]: %SOUNDID-2585%%NAME%{%NAME%}%CONTINUE% //object_gibbet_impact - for equipment: armors
 //OK Weapons
@@ -3193,7 +3195,7 @@ ItemDisplay[SET !ID (7qr OR ucl OR xh9 OR xmb OR ba5 OR uar OR zhb OR xhg OR xhb
 //PD2 UBERS DCLONE/DUNGEON/RATHMA/LUCION BOSSES UNIQUES
 ItemDisplay[PD2UBERUNI1 OR PD2UBERUNI2]: %BORDER-68%%GREEN%HOLY %PURPLE%*%RED%*%ORANGE%*%YELLOW%*     %NAME%     %YELLOW%*%ORANGE%*%RED%*%PURPLE%* %GREEN%MOLY
 //GG PD2 UNIQUES
-ItemDisplay[PD2GGUNIETH1]: %BORDER-68%%ORANGE%pick %PURPLE%*%RED%*%YELLOW%*%GREEN%*     %NAME%     %GREEN%*%YELLOW%*%RED%*%PURPLE%* %ORANGE%up
+ItemDisplay[PD2GGUNIETH1 OR PD2GGUNI1]: %BORDER-68%%ORANGE%pick %PURPLE%*%RED%*%YELLOW%*%GREEN%*     %NAME%     %GREEN%*%YELLOW%*%RED%*%PURPLE%* %ORANGE%up
 //OK PD2 UNIQUES
 ItemDisplay[PD2OKUNIETH1 OR PD2OKUNI1 OR PD2OKUNI2]: %MAP-68%%SAGE%*%DARK_GREEN%*%GRAY%*     %NAME%%GRAY%     *%DARK_GREEN%*%SAGE%*
 //Lower Value PD2 UNIQUES

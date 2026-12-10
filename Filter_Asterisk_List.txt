@@ -1,5 +1,5 @@
 VARYK'S KRYSZARD AND ROOFOO S14 FUSION: ITEMS WITH ASTERISKS
-Generated 2026-12-09 from the filter file. Counts are asterisks on EACH side of the name unless noted.
+Generated 2026-12-10 from the filter file. Counts are asterisks on EACH side of the name unless noted.
 Tier tuning by Varyk with a huge amount of help from JuxtAPoser.
 Unique and set tiers apply to UNIDENTIFIED items, so the name you see on the ground is the base item name listed here.
 New grail finds override these tiers: any unique or set you have not found yet shows 3 purple/gold (unique) or purple/green (set) asterisks with a big border, except the 4-asterisk GG/Uber items, which keep their own look and get a [GRAIL] tag.
@@ -195,7 +195,6 @@ Unique items on these bases:
   Bone Visage
   Caduceus
   Champion Axe (ethereal only)
-  Champion Sword (ethereal only)
   Conqueror Crown
   Demonhead
   Demonhide Sash
@@ -284,15 +283,22 @@ Unique items on these bases:
   Scissors Suwayyah
   The Third Eye
 
-GG PD2 uniques: "pick **** NAME **** up" (rainbow, border)
-----------------------------------------------------------
+Top GG uniques: "pick **** NAME **** up" in ORANGE (rainbow, border)
+--------------------------------------------------------------------
 Unique items on these bases:
 
   Archon Plate (ethereal only)
+  Champion Sword (ethereal only)
   Colossus Girdle (ethereal only)
+  Diadem
+  Legendary Mallet (ethereal only)
+  Sacred Armor
+  Shadow Plate (ethereal only)
+  Spired Helm
+  Unearthed Wand
 
-GG uniques: "pick **** NAME **** up" (rainbow, border)
-------------------------------------------------------
+GG uniques: "pick **** NAME **** up" in GREEN (rainbow, border)
+---------------------------------------------------------------
 Unique items on these bases:
 
   Amulet
@@ -301,19 +307,13 @@ Unique items on these bases:
   Berserker Axe (ethereal only)
   Colossus Blade
   Corona
-  Diadem
   Dimensional Shard
   Glorious Axe (ethereal only)
-  Legendary Mallet (ethereal only)
   Ring
-  Sacred Armor
-  Shadow Plate (ethereal only)
   Shako
   Spiderweb Sash
-  Spired Helm
   Thresher (ethereal only)
   Thunder Maul (ethereal only)
-  Unearthed Wand
   War Pike (ethereal only)
 
 ======================================================================
