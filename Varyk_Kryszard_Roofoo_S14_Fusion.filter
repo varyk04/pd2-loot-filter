@@ -400,6 +400,8 @@ Alias[VKWEPBOW]: (lbw OR 8lb OR 6lb OR lbb OR 8l8 OR 6l7 OR sbb OR 8s8 OR 6s7 OR
 //Two-handers: Giant Sword, Bastard Sword, Flamberge, Great Sword, both Maul lines, Pike line, Battle/Great/Giant Axe lines
 Alias[VKWEP2H]: (gis OR 9gs OR 7gs OR bsw OR 9b9 OR 7b7 OR flb OR 9fb OR 7fb OR gsd OR 9gd OR 7gd OR mau OR 9m9 OR 7m7 OR gma OR 9gm OR 7gm OR pik OR 9p9 OR 7p7 OR btx OR 9bt OR 7bt OR gax OR 9ga OR 7ga OR gix OR 9gi OR 7gi)
 //Javelins: Throwing Spear, Glaive and Short Spear lines
+//Daggers and throwing knives (all tiers): always hidden on Strict and up, even with class skills
+Alias[VKDAGGER]: (dgr OR 9dg OR 7dg OR dir OR 9di OR 7di OR kri OR 9kr OR 7kr OR bld OR 9bl OR 7bl OR tkf OR 9tk OR 7tk OR bkf OR 9bk OR 7bk)
 Alias[VKWEPJAV]: (tsp OR 9ts OR 7ts OR glv OR 9gl OR 7gl OR ssp OR 9s9 OR 7s7)
 //Ethereal-only rare lines: Javelin line and Balanced Axe line (Hurlbat, Winged Axe = Lacerator base)
 Alias[VKWEPETHONLY]: (jav OR 9ja OR 7ja OR bal OR 9b8 OR 7b8)
@@ -3310,7 +3312,7 @@ ItemDisplay[WEAPON ELT MAXSOCKETS>3 !7cm NMAG !INF !RW ED>17 (SOCK=0 OR SOCK=4) 
 //Strict (6) and up: white Fist of the Heavens scepters (any scepter) that also roll Redemption, Holy Bolt or Holy Nova
 ItemDisplay[SCEPTER SK121>0 (SK124>0 OR SK101>0 OR SK364>0) NMAG !RW FILTLVL>5 CLVL>69]: %DOT-D6%%NAME%{%NAME%}
 //Strict and Stricter (6 and 7): white items with class skills fall through to Kryszard's class skill rules (same as Recommended). Every other plain base is hidden. Max: all hidden
-ItemDisplay[NMAG (ARMOR OR WEAPON) !leg !RW !((AMASTAFF OR NECSTAFF OR ASNSTAFF OR BARSTAFF OR DRUSTAFF OR PALSTAFF OR SORSTAFF) FILTLVL~6-7) !(TOWN OR INVENTORY OR STASH OR CUBE OR EQUIPPED OR MERC) FILTLVL>5 CLVL>69]: {%NAME%}
+ItemDisplay[NMAG (ARMOR OR WEAPON) !leg !RW !((AMASTAFF OR NECSTAFF OR ASNSTAFF OR BARSTAFF OR DRUSTAFF OR PALSTAFF OR SORSTAFF) !VKDAGGER FILTLVL~6-7) !(TOWN OR INVENTORY OR STASH OR CUBE OR EQUIPPED OR MERC) FILTLVL>5 CLVL>69]: {%NAME%}
 //Recommended: elite body armor with enhanced defense (Kryszard's sockets: not 1-2)
 ItemDisplay[CHEST ELT NMAG !INF !RW ED>0 !SOCK~1-2 FILTLVL~4-5 CLVL>69]: %DOT-D6%%TIER-5%%NAME%{%NAME%}
 //Recommended: elite helms that can roll 3 sockets, with enhanced defense, 0 or 3 sockets
