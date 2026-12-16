@@ -1,5 +1,5 @@
 VARYK'S KRYSZARD AND ROOFOO S14 FUSION: ITEMS WITH ASTERISKS
-Generated 2026-12-10 from the filter file. Counts are asterisks on EACH side of the name unless noted.
+Generated 2026-12-16 from the filter file. Counts are asterisks on EACH side of the name unless noted.
 Tier tuning by Varyk with a huge amount of help from JuxtAPoser.
 Unique and set tiers apply to UNIDENTIFIED items, so the name you see on the ground is the base item name listed here.
 New grail finds override these tiers: any unique or set you have not found yet shows 3 purple/gold (unique) or purple/green (set) asterisks with a big border, except the 4-asterisk GG/Uber items, which keep their own look and get a [GRAIL] tag.
@@ -41,8 +41,11 @@ Unique items on these bases:
   Balrog Blade
   Battle Cestus
   Blade Barrier
+  Blood Spirit
   Bloodlord Skull
   Boneweave Boots
+  Cedar Bow
+  Ceremonial Bow
   Chain Boots
   Champion Axe
   Champion Sword
@@ -67,6 +70,7 @@ Unique items on these bases:
   Great Sword
   Grim Helm
   Grim Shield
+  Heavy Belt
   Heavy Bracers
   Heavy Gloves
   Kite Shield
@@ -88,6 +92,7 @@ Unique items on these bases:
   Quarterstaff
   Rune Sword
   Russet Armor
+  Sallet
   Scarabshell Boots
   Sharkskin Gloves
   Sharktooth Armor
