@@ -62,6 +62,17 @@ These rules only apply at character level 70 and up. Below that, every level wor
   - Other classes' rare barb helms and War Fists are hidden. Ethereal War Fist claws show for every class.
   - The gold cutoff is 5,000 (3,000 on Strict and Stricter).
 
+**Class skill and special bases (white items), on Strict, Stricter and Max (6, 7 and 8).** Only these show; every other white class-skill item is hidden.
+- Amazon bows: elite (Matriarchal Bow, Grand Matron Bow) with +3 Bow and Crossbow skills and 15%+ enhanced damage, 0, 4 or 5 sockets.
+- Amazon javelins: Matriarchal Javelins (ethereal or not) with +3 Javelin and Spear skills and 15%+ enhanced damage, 0 or 3 sockets.
+- Chaos: War Fist with +3 Claw Mastery, 0 or 3 sockets.
+- Plague and Venom: Feral Claws line with +3 Blade Sentinel or +3 Cobra Strike, 0 or 3 sockets.
+- Plague and Venom for Poison Strike necros: any dagger with +3 Poison Strike, 0 or 3 sockets (the one exception to hidden daggers).
+- Scepters: CTA with any Holy Shield, 0 or 5 sockets. Beast (merc): +3 Holy Shock, Prayer or Cleansing, 0 or 5 sockets.
+- Staves (elite): Infinity with Lightning Mastery plus +3 Nova, Charged Bolt or Chain Lightning, 0 or 4 sockets. Top Infinity rolls (+3 Lightning Mastery plus +2 or more of those spells) get 3 asterisks. Obsession with Cold Mastery plus +3 Blizzard or Fire Mastery plus +3 Hydra, 0 or 6 sockets. CTA with +3 Shiver Armor, 0 or 5 sockets.
+- Charsi imbue bases: plain Tiara, Diadem and Phase Blade (normal quality, no sockets).
+- Hidden: Amazon spears and pikes, barb helms, druid pelts and clubs, necro heads, wands, sorc orbs, and any class-skill item not listed above.
+
 **Bases (white and grey items)**
 - Recommended (4 and 5): only good bases, no plain ones.
   - Elite body armor with enhanced defense.
@@ -84,13 +95,10 @@ These rules only apply at character level 70 and up. Below that, every level wor
     - Mist: elite bows and crossbows that can roll 5+ sockets, with 0 or 5 sockets.
     - Madness, Faith and Wrath: elite weapons that can roll 4+ sockets (except Highland Blade), with 0 or 4 sockets.
   - Strict (6) only: ethereal merc weapon bases with 15%+ enhanced damage.
-  - White items with class skills, using Kryszard's class skill rules (the same ones Recommended uses). Daggers and throwing knives stay hidden even with skills.
-  - Fist of the Heavens scepters (any scepter) that also roll Redemption, Holy Bolt or Holy Nova. These also show on Max-Strictness.
 - Max-Strictness (8):
   - Ethereal Sacred Armor with enhanced defense, 0 or 4 sockets.
   - Ethereal elite paladin shields with 25+ all resist and enhanced defense, 0 or 4 sockets.
   - Merc runeword bases as above, ethereal only (bow and crossbow bases still show).
-  - Fist of the Heavens scepters as above. Other class skill bases are hidden.
 
 ## Set strictness
 Applies at character level 70 and up. New grail finds always show, and set amulets and rings always show since their bases are shared between sets.
