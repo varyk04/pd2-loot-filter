@@ -53,6 +53,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
   - Ethereal merc weapon bases
   - Rare druid pelts and paladin shields, even for your own class
   - Unique armor and weapons with no asterisks (new grail finds and items with the (recolor?) tag still show)
+  - Kuko Shakaku (unique Cedar Bow), even though it gets 1 asterisk on Strict
 
 **Max-Strictness (8)**
 - Same as Stricter, except:
