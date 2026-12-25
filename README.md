@@ -93,9 +93,9 @@ These rules only apply at character level 70 and up. Below that, every level wor
   - Paladin shields with 28+ all resist and enhanced defense, 0 or 4 sockets.
   - Ethereal elite paladin shields (Exile, Shattered Wall) with 15+ all resist and enhanced defense, 0 or 4 sockets.
   - Merc runeword bases with 18%+ enhanced damage:
-    - Rapture and Asylum: elite two-handers that can roll 6 sockets, except axes, with 0 or 6 sockets.
+    - Rapture and Asylum: elite two-handers that can roll 6 sockets, except axes and Amazon spears and pikes, with 0 or 6 sockets.
     - Mist: elite bows and crossbows that can roll 5+ sockets, with 0 or 5 sockets.
-    - Madness, Faith and Wrath: elite weapons that can roll 4+ sockets (except Highland Blade), with 0 or 4 sockets.
+    - Madness, Faith and Wrath: elite weapons that can roll 4+ sockets (except Highland Blade and Amazon spears and pikes), with 0 or 4 sockets. Amazon bows still count, since Act 1 mercs can use them.
   - Strict (6) only: ethereal merc weapon bases with 15%+ enhanced damage.
 - Max-Strictness (8):
   - Ethereal Sacred Armor with enhanced defense, 0 or 4 sockets.
