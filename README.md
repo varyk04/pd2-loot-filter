@@ -51,7 +51,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
 - Same as Strict, plus it hides:
   - Small (35%) rejuvenation potions. Full rejuvs still show on every level
   - Magic Large Charms
-  - Ethereal magic crafting bases
+  - Ethereal magic crafting bases from the Balanced Axe, Javelin, Throwing Spear, Flamberge, Giant Sword and Long Sword lines. Stricter keeps a shorter crafting list: Glaive, Short Spear, Maul, Great Maul, Pike, Great Axe (Champion Axe), Giant Axe (Glorious Axe), Great Sword (Colossus Blade), War Hammer, Hatchet Hands (War Fist, Assassins only), Morning Star and War Axe (Berserker Axe) lines, every tier, item level 70+
   - Ethereal merc weapon bases
   - Rare druid pelts and paladin shields, even for your own class
   - Unique armor and weapons with no asterisks (new grail finds and items with the (recolor?) tag still show)
