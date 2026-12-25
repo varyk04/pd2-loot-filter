@@ -1,5 +1,5 @@
 VARYK'S KRYSZARD AND ROOFOO S14 FUSION: ITEMS WITH ASTERISKS
-Generated 2026-12-24 from the filter file. Counts are asterisks on EACH side of the name unless noted.
+Generated 2026-12-25 from the filter file. Counts are asterisks on EACH side of the name unless noted.
 Tier tuning by Varyk with a huge amount of help from JuxtAPoser.
 Unique and set tiers apply to UNIDENTIFIED items, so the name you see on the ground is the base item name listed here.
 New grail finds override these tiers: any unique or set you have not found yet shows 3 purple/gold (unique) or purple/green (set) asterisks with a big border, except the 4-asterisk GG/Uber items, which keep their own look and get a [GRAIL] tag.
@@ -84,6 +84,7 @@ Unique items on these bases:
   Mage Plate
   Martel de Fer (ethereal only)
   Matriarchal Bow
+  Matriarchal Javelin
   Maul (ethereal only)
   Mesh Boots
   Mighty Scepter
@@ -213,7 +214,6 @@ Unique items on these bases:
   Kraken Shell
   Legend Spike
   Legendary Mallet
-  Matriarchal Javelin
   Matriarchal Spear
   Mesh Armor
   Military Axe (ethereal only)
