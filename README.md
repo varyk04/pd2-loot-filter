@@ -69,7 +69,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
 - Amazon javelins: Matriarchal Javelins (ethereal or not) with +3 Javelin and Spear skills and 15%+ enhanced damage, 0 or 3 sockets.
 - Chaos: War Fist with +3 Claw Mastery, 0 or 3 sockets.
 - Plague and Venom: Feral Claws line with +3 Blade Sentinel or +3 Cobra Strike, 0 or 3 sockets.
-- Plague and Venom for Poison Strike necros: any dagger with +3 Poison Strike, 0 or 3 sockets (the one exception to hidden daggers).
+- Plague and Venom for Poison Strike necros: any non-ethereal dagger with +3 Poison Strike, 0 or 3 sockets (the one exception to hidden daggers).
 - Scepters: CTA with any Holy Shield, 0 or 5 sockets. Beast (merc): +3 Holy Shock, Prayer or Cleansing, 0 or 5 sockets.
 - Staves (elite): Infinity with Lightning Mastery plus +3 Nova, Charged Bolt or Chain Lightning, 0 or 4 sockets. Top Infinity rolls (+3 Lightning Mastery plus +2 or more of those spells) get 3 asterisks. Obsession with Cold Mastery plus +3 Blizzard or Fire Mastery plus +3 Hydra, 0 or 6 sockets. CTA with +3 Shiver Armor, 0 or 5 sockets.
 - Charsi imbue bases: plain Tiara, Diadem and Phase Blade (normal quality, not ethereal, no sockets).
