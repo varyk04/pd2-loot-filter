@@ -26,7 +26,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
 - All rare armor, helms, gloves, boots, belts, rings, amulets, circlets and jewels show, except ethereal ones.
 - Regular rare shields: only Monarch, Aegis and Ward (the bases that can roll 4 sockets).
 - Magic weapons, armor, quivers, rings, amulets and circlets are hidden. Magic jewels and charms still show as in Kryszard's filter.
-- Crafting bases: ethereal magic weapons from the Maul, Great Maul, War Hammer, Morning Star, Pike, Balanced Axe (Winged Axe, the Lacerator base), Glaive, Short Spear, Javelin, Throwing Spear, Great Sword (Colossus Blade), Flamberge (Colossus Sword), Giant Sword (Balrog Blade) and Long Sword (Cryptic Sword) lines, item level 70+. Every tier shows, since bases can be upgraded after crafting.
+- Crafting bases: ethereal magic weapons from the Maul, Great Maul, War Hammer, Morning Star, Pike, Balanced Axe (Winged Axe, the Lacerator base), Glaive, Short Spear, Javelin, Throwing Spear, Great Sword (Colossus Blade) and Long Sword (Cryptic Sword) lines, item level 70+. Every tier shows, since bases can be upgraded after crafting.
 - Ethereal rares that are not weapons are hidden.
 - Arrows and quivers only show for Amazons.
 - Rare class items show at item level 70 and up. Your own class gets a minimap pin.
@@ -51,7 +51,7 @@ These rules only apply at character level 70 and up. Below that, every level wor
 - Same as Strict, plus it hides:
   - Small (35%) rejuvenation potions. Full rejuvs still show on every level
   - Magic Large Charms
-  - Ethereal magic crafting bases from the Balanced Axe, Javelin, Throwing Spear, Flamberge, Giant Sword and Long Sword lines. Stricter keeps a shorter crafting list: Glaive, Short Spear, Maul, Great Maul, Pike, Great Axe (Champion Axe), Giant Axe (Glorious Axe), Great Sword (Colossus Blade), War Hammer, Hatchet Hands (War Fist, Assassins only), Morning Star and War Axe (Berserker Axe) lines, every tier, item level 70+
+  - Ethereal magic crafting bases from the Balanced Axe, Javelin, Throwing Spear and Long Sword lines. Stricter keeps a shorter crafting list: Glaive, Short Spear, Maul, Great Maul, Pike, Great Axe (Champion Axe), Giant Axe (Glorious Axe), Great Sword (Colossus Blade), War Hammer, Hatchet Hands (War Fist, Assassins only), Morning Star and War Axe (Berserker Axe) lines, every tier, item level 70+
   - Ethereal merc weapon bases
   - Rare druid pelts and paladin shields, even for your own class
   - Unique armor and weapons with no asterisks (new grail finds and items with the (recolor?) tag still show)
